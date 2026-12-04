@@ -1,0 +1,3 @@
+# Full install: core + dense embeddings for hybrid search (ONNX runtime, no PyTorch).
+-r requirements-core.txt
+fastembed>=0.4
